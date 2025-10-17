@@ -207,10 +207,10 @@ ${notes
       )}
 
       {/* Debug Object */}
-      <DebugObject
+      {/* <DebugObject
         data={{ transcript, tasks, events, notes, storageInfo }}
         title="Raw Response Data"
-      />
+      /> */}
 
       {/* Events */}
       {events.length > 0 && (

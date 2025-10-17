@@ -13,7 +13,7 @@ import type {
 } from "./types";
 
 export default function Home() {
-  const [outputMode, setOutputMode] = useState<OutputMode>("markdown");
+  const [outputMode, setOutputMode] = useState<OutputMode>("json");
   const [inputMethod, setInputMethod] = useState<"record" | "upload">("record");
   const [audioData, setAudioData] = useState<{
     data: string;
