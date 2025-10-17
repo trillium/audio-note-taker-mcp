@@ -292,7 +292,7 @@ export default function Home() {
         {/* Header */}
         <div className="text-center mb-8">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Jott.AI
+            Jot AI
           </h1>
           <p className="text-lg md:text-xl text-teal-200 mb-2">
             AI-powered voice notes that transform into actionable tasks
